@@ -1,0 +1,65 @@
+.women-banner {
+  height: 50vh;
+  background: url("https://i.pinimg.com/736x/ec/6a/85/ec6a85f49f587f53071d9c03beb31c1a.jpg")
+    center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-shadow: 0 3px 6px rgba(0,0,0,0.5);
+  color: white;
+}
+
+.women-banner h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.women-banner p {
+  font-size: 1.2rem;
+}
+
+/* PRODUCT SECTION */
+.women-products {
+  padding: 40px 60px;
+  text-align: center;
+}
+
+.women-grid {
+  margin-top: 30px;
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.women-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+  transition: 0.3s;
+}
+
+.women-card:hover {
+  transform: translateY(-8px);
+}
+
+.women-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.women-card button {
+  margin-top: 10px;
+  background: #ff5e8e;
+  color: white;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.women-card button:hover {
+  background: #ff2d70;
+}
